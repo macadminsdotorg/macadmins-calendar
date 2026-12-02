@@ -388,6 +388,15 @@ events:
     website: "https://www.icloud.com/invites/099GGYxRDv9wqEM7fy0tEULXg"
     type: "meetup"
 
+  - name: "Mac Admins Japan Meetup #2"
+    start_date: "2027-03-10"
+    end_date: "2027-03-10"
+    location: "Tokyo, Japan"
+    organizer: "Mac Admins Japan"
+    website: "https://luma.com/ef2wvoqm"
+    type: "meetup"
+    language: "ja"
+
   - name: "Mac Admins Europe"
     start_date: "2027-04-15"
     end_date: "2027-04-15"

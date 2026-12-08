@@ -396,6 +396,14 @@ events:
     website: "https://www.icloud.com/invites/099GGYxRDv9wqEM7fy0tEULXg"
     type: "meetup"
 
+  - name: "February 2027 Meetup"
+    start_date: "2027-02-02"
+    end_date: "2027-02-02"
+    location: "New York, NY"
+    organizer: "NYC Mac Admins"
+    website: "https://nycmacadmins.com/events/2027-02-02-february-meetup/"
+    type: "meetup"
+
   - name: "Mac Admins Japan Meetup #2"
     start_date: "2027-03-10"
     end_date: "2027-03-10"

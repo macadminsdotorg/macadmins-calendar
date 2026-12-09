@@ -388,6 +388,14 @@ events:
     website: "https://luma.com/m7gtvsvy"
     type: "meetup"
 
+  - name: "Benelux Mac Admins DPG Edition"
+    start_date: "2026-12-17"
+    end_date: "2026-12-17"
+    location: "Antwerpen, Belgium"
+    organizer: "Benelux Mac admins user group"
+    website: "https://luma.com/dkk2gwxp"
+    type: "meetup"
+
   - name: "Life Goes by Slow (a Holiday Social Meetup)"
     start_date: "2026-12-19"
     end_date: "2026-12-19"

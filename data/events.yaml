@@ -380,6 +380,14 @@ events:
     website: "https://dallasappleadmins.org/2026/11/19/December2026Meetup.html"
     type: "meetup"
 
+  - name: "Greater Philadelphia Mac Admins December Meetup (Holiday Special)"
+    start_date: "2026-12-15"
+    end_date: "2026-12-15"
+    location: "Philadelphia, PA, USA"
+    organizer: "Greater Philadelphia Mac Admins"
+    website: "https://www.eventbrite.com/e/philly-macadmins-holiday-special-tickets-2006344882553?aff=ebdsshcopyurl"
+    type: "meetup"
+
   - name: "Music City Mac Admins Holiday Social 🎄"
     start_date: "2026-12-16"
     end_date: "2026-12-16"

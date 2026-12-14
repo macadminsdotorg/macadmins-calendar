@@ -438,6 +438,14 @@ events:
     videos: "https://www.youtube.com/@MacAdminsEU"
     archive: "https://macadmins-eu.org/previous-years/"
 
+  - name: "MacDevOps YVR"
+    start_date: "2027-06-24"
+    end_date: "2027-06-25"
+    location: "Vancouver, BC, Canada"
+    website: "https://mdoyvr.com/"
+    type: "conference"
+    videos: "https://www.youtube.com/c/MDOYVR"
+
   - name: "PSU MacAdmins"
     full_name: "Penn State University MacAdmins Conference"
     start_date: "2027-07-13"

@@ -396,6 +396,14 @@ events:
     website: "https://luma.com/m7gtvsvy"
     type: "meetup"
 
+  - name: "⌘+? Help User Group Meet Up!"
+    start_date: "2026-12-16"
+    end_date: "2026-12-16"
+    location: "Online"
+    organizer: "The ⌘+? Help User Group"
+    website: "https://luma.com/a24i7q2o"
+    type: "meetup"
+
   - name: "Benelux Mac Admins DPG Edition"
     start_date: "2026-12-17"
     end_date: "2026-12-17"
